@@ -1,25 +1,42 @@
-# Exploratory Data Analysis
+# Exploratory Data Analysis (EDA)
 
-**Guided EDA coursework & practical notebooks** · Python · pandas · NumPy · Matplotlib · Seaborn
+**Python · pandas · NumPy · Matplotlib · Seaborn**
 
-This repository collects the exploratory data analysis exercises I practiced while learning to understand tabular datasets, investigate distributions and identify relationships between variables.
+Two **guided exploratory data analysis exercises** exploring data distributions, missing values, outliers and relationships between variables.
 
-**Scope and ownership:** These are guided learning exercises, not independent research projects.
+## Studies
 
-## Study notebooks
+### 🚗 MPG — Vehicle fuel efficiency
 
-| Study | Focus |
-| --- | --- |
-| [MPG](mpg/mpg_analysis.ipynb) | Missing values, distributions, outliers, correlations and feature relationships |
-| [Wine Quality](wine_quality/wine_quality_analysis.ipynb) | Distributions, correlations and red/white wine comparisons |
+[Open notebook](mpg/mpg_analysis.ipynb)
 
-## Getting started
+Uses descriptive statistics, data-quality checks, grouped summaries and visualizations to explore the relationship between vehicle characteristics and fuel economy.
 
-1. Create and activate a Python virtual environment.
-2. Install dependencies: `python -m pip install -r requirements.txt`.
-3. Open Jupyter: `python -m jupyter notebook`.
-4. Run each notebook from its own directory with the corresponding CSV.
+### 🍷 Wine Quality
 
-## Data and reproducibility
+[Open notebook](wine_quality/wine_quality_analysis.ipynb)
 
-The notebooks were run locally during the cleanup using Python 3.12. Dependency versions are not locked, and the analyses are intended for learning rather than validated research. See [DATA_SOURCES.md](DATA_SOURCES.md) for dataset information.
+Uses summaries, frequency distributions, group comparisons, correlation analysis, box plots and heatmaps to inspect wine measurements and quality.
+
+## Tools
+
+Python · pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
+
+## Run locally
+
+```bash
+python -m venv .venv
+# Activate the environment, then:
+python -m pip install -r requirements.txt
+python -m jupyter notebook
+```
+
+Open each notebook from its own directory and run cells in order, with the corresponding local CSV file.
+
+## Scope and reproducibility
+
+- These are **guided learning exercises**, not independent research projects or production models.
+- Correlations are exploratory and do not imply causation.
+- The original notebooks currently lack explanatory Markdown sections; the code and visualizations illustrate the analysis. This is a future documentation improvement.
+- Dataset source versions and redistribution permissions have not been individually verified; see [DATA_SOURCES.md](DATA_SOURCES.md).
+- Dependency versions are not pinned, so exact reproduction across environments is not guaranteed.
