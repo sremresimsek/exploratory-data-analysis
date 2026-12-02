@@ -1,42 +1,32 @@
-# Exploratory Data Analysis (EDA)
+# Exploratory Data Analysis
 
 **Python · pandas · NumPy · Matplotlib · Seaborn**
 
-Two **guided exploratory data analysis exercises** exploring data distributions, missing values, outliers and relationships between variables.
+This repository contains two exploratory data analysis notebooks I worked on while learning to examine datasets with Python. I used descriptive statistics and visualizations to inspect distributions, missing values, outliers and relationships between features.
 
-## Studies
+## Projects
 
 ### 🚗 MPG — Vehicle fuel efficiency
 
-[Open notebook](mpg/mpg_analysis.ipynb)
+[View notebook](mpg/mpg_analysis.ipynb)
 
-Uses descriptive statistics, data-quality checks, grouped summaries and visualizations to explore the relationship between vehicle characteristics and fuel economy.
+I explored how vehicle characteristics such as weight, horsepower and model year relate to fuel economy. The notebook includes summaries, grouped statistics, plots and correlation analysis.
 
 ### 🍷 Wine Quality
 
-[Open notebook](wine_quality/wine_quality_analysis.ipynb)
+[View notebook](wine_quality/wine_quality_analysis.ipynb)
 
-Uses summaries, frequency distributions, group comparisons, correlation analysis, box plots and heatmaps to inspect wine measurements and quality.
+I examined physicochemical measurements and quality scores, comparing distributions and correlations with pandas, Matplotlib and Seaborn.
 
-## Tools
-
-Python · pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
-
-## Run locally
+## Running the notebooks
 
 ```bash
 python -m venv .venv
-# Activate the environment, then:
+# Activate the environment
 python -m pip install -r requirements.txt
 python -m jupyter notebook
 ```
 
-Open each notebook from its own directory and run cells in order, with the corresponding local CSV file.
+Both notebooks read a CSV file from their own directory. See [DATA_SOURCES.md](DATA_SOURCES.md) for dataset download links and expected filenames.
 
-## Scope and reproducibility
-
-- These are **guided learning exercises**, not independent research projects or production models.
-- Correlations are exploratory and do not imply causation.
-- The original notebooks currently lack explanatory Markdown sections; the code and visualizations illustrate the analysis. This is a future documentation improvement.
-- Dataset source versions and redistribution permissions have not been individually verified; see [DATA_SOURCES.md](DATA_SOURCES.md).
-- Dependency versions are not pinned, so exact reproduction across environments is not guaranteed.
+These analyses were part of my guided data science practice.
