@@ -2,3 +2,9 @@
 __pycache__/
 .ipynb_checkpoints/
 .env
+
+# Downloaded datasets
+*.csv
+*.tsv
+*.xlsx
+*.xls
